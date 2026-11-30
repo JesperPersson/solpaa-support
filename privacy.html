@@ -44,16 +44,61 @@
 
   <main>
     <section>
-      <p class="muted">Senest opdateret: 2. juli 2026</p>
-      <p>Din private data er din egen. <strong>Sol på!</strong> kræver ingen konto, indsamler ikke
-      personlige oplysninger for at identificere dig, bruger ikke data til markedsføring eller
-      sporing på tværs af apps – og vi sælger aldrig data videre.</p>
+      <p class="muted">Senest opdateret: 30. november 2026</p>
+      <p>Din private data er din egen. <strong>Sol på!</strong> kræver ingen konto, bruger ikke
+      reklame-id, bruger ikke data til markedsføring eller sporing på tværs af apps – og vi sælger
+      aldrig data videre. Brugsstatistik indsamles kun, hvis du selv siger ja.</p>
+      <p>Dataansvarlig er Jesper Persson (kontakt nederst på siden).</p>
 
       <h3>Placering</h3>
       <p>Hvis du giver tilladelse, bruger appen din placering til at vise solforholdene, hvor du er.
       Placeringen behandles på din enhed for at beregne sol og skygge og bliver ikke gemt på vores
       servere eller delt med tredjeparter. Du kan til enhver tid slå placering fra i Indstillinger,
       og appen kan stadig bruges ved at søge efter et sted.</p>
+
+      <h3>Brugsstatistik (Google Analytics) – kun med dit samtykke</h3>
+      <p>Første gang du bruger appen, spørger vi, om vi må indsamle brugsstatistik. Siger du nej,
+      eller lukker du spørgsmålet, indsamles der ingen brugsstatistik. Siger du ja, bruger vi
+      Google Analytics for Firebase til at forstå, hvordan appen bruges, så vi kan forbedre den.</p>
+      <ul>
+        <li><strong>Hvad:</strong> hvilke funktioner der bruges – fx at du vælger en etage eller en
+        anden dato, søger efter et sted, deler et sted, åbner visningen “Hele året”, ser
+        købsmulighederne eller gennemfører et køb (hvilket produkt) – samt sponsorerede steder, der
+        vises eller trykkes på. Desuden standardoplysninger som appåbninger, sessioner, appversion,
+        enhedstype, operativsystem, sprog og omtrentligt land/område.</li>
+        <li><strong>Hvad ikke:</strong> vi sender ikke det, du skriver i søgefeltet (det kan være en
+        adresse), ikke din præcise placering og ikke stedernes koordinater. Vi bruger ikke
+        reklame-id (IDFA) eller leverandør-id (IDFV), og data bruges ikke til annoncer eller
+        sporing på tværs af apps.</li>
+        <li><strong>Identifikation:</strong> data knyttes til et tilfældigt app-installations-id –
+        ikke til dit navn, din e-mail eller din Apple-konto.</li>
+        <li><strong>Grundlag og opbevaring:</strong> behandlingen sker på grundlag af dit samtykke
+        (GDPR art. 6, stk. 1, litra a). Data opbevares hos Google i højst 14 måneder. Google LLC
+        er certificeret under EU-US Data Privacy Framework, som dækker overførsel til USA.</li>
+        <li><strong>Fortryd når som helst:</strong> slå <em>Indstillinger → Sol På! → Del
+        brugsstatistik</em> fra. Så stopper indsamlingen med det samme.</li>
+      </ul>
+      <p>Se <a href="https://firebase.google.com/support/privacy" target="_blank"
+      rel="noopener">Firebase og privatliv</a> og
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Googles
+      privatlivspolitik</a>.</p>
+
+      <h3>Køb af solrapporter</h3>
+      <p>Solrapporter og Boligjagt-pas købes via App Store. Betalingen håndteres af Apple, og vi
+      modtager aldrig dine betalingsoplysninger, dit navn eller din Apple-konto – se
+      <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apples
+      privatlivspolitik</a>.</p>
+      <p>For at huske dine køb gemmer appen købenes transaktionsnumre fra App Store og
+      koordinaterne for de steder, du har låst op, <strong>på din enhed og i din egen iCloud</strong>
+      (iCloud-nøgle-værdi-lager). Det er derfor, dine køb følger med, hvis du geninstallerer appen
+      eller bruger den på en anden enhed. Disse oplysninger ligger i din iCloud-konto, og vi har
+      ikke adgang til dem. Du kan slette dem ved at slette appen og fjerne dens data under
+      <em>Indstillinger → [dit navn] → iCloud → Administrer lager</em>.</p>
+
+      <h3>PDF-solrapporter</h3>
+      <p>Når du har låst et sted op, laver appen en PDF-rapport på din enhed. Kortudsnittet i
+      rapporten hentes fra Apple Maps for det pågældende område. Rapporten sendes ikke til os –
+      den deles kun, hvis du selv vælger at dele den.</p>
 
       <h3>Kort- og højdedata</h3>
       <p>Appen viser kort via Apple Maps (MapKit), som indlæser kortudsnit fra Apple som en del af
@@ -62,6 +107,12 @@
       højdedata fra Datafordeleren (GeoDanmark-bygninger og Danmarks Højdemodel) for at beregne
       skygger. Forespørgslerne indeholder kun det kortområde, der vises – aldrig personlige
       oplysninger – og bruges alene til at besvare forespørgslen.</p>
+
+      <h3>Sponsorerede steder</h3>
+      <p>Listen over sponsorerede steder (fx caféer) hentes via Google Firebase Remote Config.
+      Forespørgslen indeholder et tilfældigt app-installations-id og appversion – ikke din placering.
+      Visninger af og tryk på sponsorerede steder indgår kun i brugsstatistikken, hvis du har sagt ja
+      til den.</p>
 
       <h3>Diagnostik (nedbrud og ydelse)</h3>
       <p>For at gøre appen mere stabil bruger vi Google Firebase (Crashlytics og Performance
@@ -72,9 +123,12 @@
       og privatliv</a>.</p>
 
       <h3>Dine rettigheder</h3>
-      <p>Da appen ikke indsamler oplysninger, der kan identificere dig, ligger der ingen
-      personoplysninger hos os, som kan udleveres eller slettes. Har du spørgsmål til dine
-      rettigheder efter databeskyttelsesforordningen (GDPR), er du altid velkommen til at skrive.</p>
+      <p>Efter databeskyttelsesforordningen (GDPR) har du ret til indsigt, berigtigelse, sletning,
+      begrænsning og indsigelse, og du kan til enhver tid trække dit samtykke til brugsstatistik
+      tilbage (se ovenfor). Brugsstatistikken er knyttet til et tilfældigt installations-id og ikke
+      til dig som person, så vi kan som regel ikke finde netop dine data – men skriv endelig, så
+      hjælper vi så godt, vi kan. Du kan også klage til
+      <a href="https://www.datatilsynet.dk" target="_blank" rel="noopener">Datatilsynet</a>.</p>
 
       <h3>Børn</h3>
       <p>Appen er ikke målrettet børn under 13 år og indsamler ikke bevidst data om dem.</p>
@@ -92,9 +146,9 @@
 
     <section id="english">
       <h2>Privacy policy (English summary)</h2>
-      <p class="muted">Last updated: 2 July 2026</p>
-      <p><strong>Sol på!</strong> requires no account and collects no information that identifies
-      you. We never sell data.</p>
+      <p class="muted">Last updated: 30 November 2026</p>
+      <p><strong>Sol på!</strong> requires no account, uses no advertising ID and never sells data.
+      Usage analytics are collected only if you opt in. Data controller: Jesper Persson.</p>
       <ul>
         <li><strong>Location</strong> — with your permission, your location is used on-device to
         show sun conditions where you are. It is never stored on our servers or shared. The app
@@ -103,6 +157,22 @@
         public building and elevation data is fetched from the Danish public services
         (Datafordeleren: GeoDanmark, Danmarks Højdemodel). Requests contain only the visible map
         area, never personal information.</li>
+        <li><strong>Usage analytics (opt-in only)</strong> — if you agree when asked, we use Google
+        Analytics for Firebase to see which features are used (e.g. choosing a floor or date,
+        searching, sharing, opening the year view, seeing the purchase options, completing a
+        purchase) plus standard app, device and approximate-region information. We never send what
+        you type in search, your precise location or the coordinates of places, and we use no
+        advertising ID (IDFA) or vendor ID (IDFV). Data is tied to a random app-installation ID,
+        kept for at most 14 months, and processed on the basis of your consent; Google LLC is
+        certified under the EU-US Data Privacy Framework. Turn it off any time in
+        <em>Settings → Sol På! → Del brugsstatistik</em>.</li>
+        <li><strong>Purchases</strong> — sun reports and the 60-day pass are bought through the App
+        Store; Apple handles payment and we never receive your payment details or Apple ID. To
+        remember purchases, the app stores App Store transaction numbers and the coordinates of
+        places you unlocked on your device and in your own iCloud (key-value storage), which we
+        cannot access. PDF reports are created on your device and only shared if you share them.</li>
+        <li><strong>Sponsored places</strong> — the list is fetched via Firebase Remote Config with a
+        random installation ID and app version, never your location.</li>
         <li><strong>Diagnostics</strong> — we use Google Firebase (Crashlytics and Performance
         Monitoring) to collect anonymous crash and performance data (e.g. device model, OS
         version, load times). This data is not linked to your identity and is not used for
@@ -111,7 +181,11 @@
         <li><strong>Children</strong> — the app is not directed at children under 13 and does not
         knowingly collect data about them.</li>
       </ul>
-      <p>Questions? Contact <a href="mailto:hello@codeswain.com">hello@codeswain.com</a>.</p>
+      <p>You have the rights of access, rectification, erasure, restriction and objection under
+      the GDPR, and may withdraw consent at any time. You can also complain to the Danish Data
+      Protection Agency (<a href="https://www.datatilsynet.dk" target="_blank"
+      rel="noopener">Datatilsynet</a>). Questions? Contact
+      <a href="mailto:hello@codeswain.com">hello@codeswain.com</a>.</p>
     </section>
 
     <section>
